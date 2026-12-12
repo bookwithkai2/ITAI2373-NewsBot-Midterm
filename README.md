@@ -69,6 +69,3 @@ BBC News corpus (D. Greene and P. Cunningham, "Practical Solutions to the Proble
 * Training data is from one outlet and one period (2004 to 2005); there is no Health category, so health stories are flagged as low confidence.
 * The small spaCy model makes some type errors (for example political parties tagged as people).
 * Lexicon based sentiment and emotion scores are signals, not ground truth.
-
-## 🎥 Video Demonstration
-[Optional: add your video link here]
